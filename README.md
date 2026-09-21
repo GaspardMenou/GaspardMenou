@@ -1,24 +1,32 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Gaspard Menou — réseaux, internet des objets, systèmes embarqués" width="880">
+  <img src="assets/banner-light.svg" alt="Gaspard Menou, réseaux, internet des objets et systèmes embarqués" width="880">
 </picture>
 
-```
-$ whoami
-étudiant ingénieur à Centrale Méditerranée — je conçois des systèmes
-qui mesurent le monde physique et le mettent en réseau.
-```
+Étudiant ingénieur à [Centrale Méditerranée](https://www.centrale-med.fr/), je conçois des systèmes qui mesurent le monde physique et le mettent en réseau.
 
 ## ~/rami
 
-![Stage de recherche, 2026](https://img.shields.io/badge/stage%20de%20recherche-2026-2ea043?style=flat-square&labelColor=444d56) &nbsp;Laboratoire [ILIA](https://web.umons.ac.be/ilia/en/home/) · Université de Mons, Belgique
+Stage de recherche en 2026 au laboratoire [ILIA](https://web.umons.ac.be/ilia/en/home/), Université de Mons, Belgique.
 
-**RAMi** — *Real-time Architecture for Monitoring*. J'ai développé une architecture IoT médicale pour le suivi en temps réel de patients âgés : de l'acquisition capteur jusqu'à l'inférence, en passant par le traitement en périphérie et un transport MQTT.
+**RAMi** (*Real-time Architecture for Monitoring*) est une architecture IoT médicale pour le suivi en temps réel de patients âgés.
+
+J'ai développé la chaîne qui relie les capteurs à l'interface de suivi : acquisition des données, traitement en périphérie, transport MQTT et Kafka, stockage et visualisation en temps réel.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/rami-dark.svg">
-  <img src="assets/rami-light.svg" alt="Architecture RAMi : capteurs physiologiques, passerelle edge computing, broker MQTT, inférence et alertes temps réel" width="796">
+  <img src="assets/rami-light.svg" alt="Architecture RAMi : capteurs ESP32 via MQTT → passerelle MQTT vers Kafka → backend cloud et TimescaleDB → interface Vue 3 via WebSocket" width="480">
 </picture>
+
+[Explorer le code de RAMi](https://github.com/umons-ig/Iot-RAMI)
+
+## ~/lance
+
+J'ai également contribué à **LANCE** (*LLM Agent for Network Compromise Evaluation*), un agent LLM pour l'évaluation de la sécurité de réseaux IoT dans un cadre autorisé.
+
+Le projet associe un pipeline en six phases, un benchmark de scénarios IoT et un tableau de bord pour examiner les vulnérabilités détectées, leurs preuves et les résultats des tests.
+
+[Explorer le code de LANCE](https://github.com/Tanguyvans/LANCE)
 
 ## ~/stack
 
@@ -31,24 +39,16 @@ qui mesurent le monde physique et le mettent en réseau.
 
 ## ~/associations
 
-Je m'investis dans plusieurs associations étudiantes de [Centrale Méditerranée](https://www.centrale-med.fr/), où je mêle technique, gestion de projet et communication.
+À Centrale Méditerranée, je mêle fabrication, gestion de projet et communication.
 
-| association | rôle | ce que j'y fais |
-| :--- | :--- | :--- |
-| [**FabLab Marseille**](https://fablab.asso.centrale-marseille.fr/) | `vice-président` | J'encadre les projets étudiants en fabrication numérique et je coordonne les activités du laboratoire. |
-| [**E-Gab**](https://www.instagram.com/e_gab_ecm/) | `responsable fablab` | J'accompagne les membres dans la conception et la réalisation de leurs prototypes. |
-| [**EC'lairage**](https://eclairage.asso.centrale-med.fr/) | `responsable com` | Je gère la communication de l'association de régie son et lumière, et la mise en place technique d'événements étudiants. |
+**[FabLab Marseille](https://fablab.asso.centrale-marseille.fr/) · Vice-président**<br>
+J'encadre les projets étudiants en fabrication numérique et je coordonne les activités du laboratoire.
 
-## ~/repères
+**[E-Gab](https://www.instagram.com/e_gab_ecm/) · Responsable fablab**<br>
+J'accompagne les membres dans la conception et la réalisation de leurs prototypes.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GaspardMenou&theme=github_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GaspardMenou&theme=github" alt="Statistiques GitHub" height="175">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GaspardMenou&theme=github_dark&utcOffset=2">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GaspardMenou&theme=github&utcOffset=2" alt="Heures de commit" height="175">
-</picture>
+**[EC'lairage](https://eclairage.asso.centrale-med.fr/) · Responsable communication**<br>
+Je gère la communication de l'association de régie son et lumière et je participe à la mise en place technique des événements étudiants.
 
 ## ~/liens
 
@@ -56,4 +56,4 @@ Je m'investis dans plusieurs associations étudiantes de [Centrale Méditerrané
 
 ---
 
-<sub>marseille · mmxxvi</sub> <img align="right" src="https://komarev.com/ghpvc/?username=GaspardMenou&style=flat-square&color=444d56&label=vues" alt="Vues du profil">
+<sub>marseille · mmxxvi</sub>
