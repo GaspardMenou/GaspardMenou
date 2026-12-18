@@ -1,59 +1,45 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Gaspard Menou, réseaux, internet des objets et systèmes embarqués" width="880">
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Gaspard Menou · Marseille" width="100%">
+  </picture>
+</p>
 
-Étudiant ingénieur à [Centrale Méditerranée](https://www.centrale-med.fr/), je conçois des systèmes qui mesurent le monde physique et le mettent en réseau.
+Je suis en 3ᵉ année du cycle ingénieur à [Centrale Méditerranée](https://www.centrale-mediterranee.fr/fr), en informatique (parcours **DO‑IT**). Je code pour attraper mon métro le matin et caler les lumières sur la musique le soir.
 
-## ~/rami
+[gaspardm.fr](https://gaspardm.fr/) · [LinkedIn](https://www.linkedin.com/in/gaspard-menou-100421331/) · [M’écrire](mailto:gaspard.menou@centrale-med.fr)
 
-Stage de recherche en 2026 au laboratoire [ILIA](https://web.umons.ac.be/ilia/en/home/), Université de Mons, Belgique.
+## Projets perso
 
-**RAMi** (*Real-time Architecture for Monitoring*) est une architecture IoT médicale pour le suivi en temps réel de patients âgés.
+### <img src="assets/rtmpix.svg" alt="" width="30" align="top"> [rtmpix](https://github.com/GaspardMenou/rtmpix) · Je pars quand ?
 
-J'ai développé la chaîne qui relie les capteurs à l'interface de suivi : acquisition des données, traitement en périphérie, transport MQTT et Kafka, stockage et visualisation en temps réel.
+Si le métro passe dans 12 minutes et qu’il m’en faut 9 pour rejoindre le quai, mon horloge affiche **3 min**. Ce service Python croise mon emploi du temps avec les horaires de la RTM, correspondances comprises.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rami-dark.svg">
-  <img src="assets/rami-light.svg" alt="Architecture RAMi : capteurs ESP32 via MQTT → passerelle MQTT vers Kafka → backend cloud et TimescaleDB → interface Vue 3 via WebSocket" width="480">
-</picture>
+### <img src="assets/djlink.svg" alt="" width="30" align="top"> [DJ Link](https://github.com/GaspardMenou/djlink) · Son et lumière
 
-[Explorer le code de RAMi](https://github.com/umons-ig/Iot-RAMI)
+J’ai développé une application en Java qui suit les quatre decks d’un XDJ-AZ et transmet le tempo à la régie lumière en MIDI ou en OSC. Un simulateur permet d’essayer l’interface sans platines.
 
-## ~/lance
+### <img src="assets/scdl.svg" alt="" width="30" align="top"> [scdl](https://github.com/GaspardMenou/scdl) · Trier mes morceaux
 
-J'ai également contribué à **LANCE** (*LLM Agent for Network Compromise Evaluation*), un agent LLM pour l'évaluation de la sécurité de réseaux IoT dans un cadre autorisé.
+`hardtechno`, `Hard-Techno` et `HARD TECHNO` finissent dans la même playlist. scdl nettoie les titres et les métadonnées des morceaux SoundCloud pour Rekordbox et Apple Music.
 
-Le projet associe un pipeline en six phases, un benchmark de scénarios IoT et un tableau de bord pour examiner les vulnérabilités détectées, leurs preuves et les résultats des tests.
+## Recherche en IoT
 
-[Explorer le code de LANCE](https://github.com/Tanguyvans/LANCE)
+**[RAMi](https://github.com/umons-ig/Iot-RAMI)** · Lors de mon stage en 2026 au laboratoire [ILIA de l’Université de Mons](https://web.umons.ac.be/ilia/en/home/), j’ai développé un système de suivi en temps réel de patients âgés, des capteurs ESP32 à l’interface Vue. J’ai aussi intégré les capteurs à Home Assistant via MQTT.
 
-## ~/stack
+<details>
+  <summary>Voir le trajet d’une mesure dans RAMi</summary>
 
-| domaine | outils &amp; technologies |
-| :--- | :--- |
-| réseaux &amp; IoT | `MQTT` `ESP32` `Arduino` `edge computing` |
-| programmation | `Python` `C` `MATLAB` |
-| outillage | `Git` `Linux` `Docker` `LaTeX` |
-| immersif &amp; fabrication | `VR / AR` `impression 3D` `découpe laser` |
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/rami-dark.svg">
+    <img src="assets/rami-light.svg" alt="Les capteurs ESP32 publient en MQTT. Une passerelle relaie les mesures via Kafka. Le serveur les stocke dans TimescaleDB et les transmet à Vue 3 par WebSocket." width="480">
+  </picture>
+</details>
 
-## ~/associations
+**[LANCE](https://github.com/Tanguyvans/LANCE)** · Comment évaluer un agent IA chargé d’auditer un réseau IoT ? J’ai contribué à automatiser le déploiement des scénarios de test avec Ansible et à améliorer le tableau de bord qui présente les résultats.
 
-À Centrale Méditerranée, je mêle fabrication, gestion de projet et communication.
+## À Centrale
 
-**[FabLab Marseille](https://fablab.asso.centrale-marseille.fr/) · Vice-président**<br>
-J'encadre les projets étudiants en fabrication numérique et je coordonne les activités du laboratoire.
+Chez **[EC’Lairage](https://eclairage.asso.centrale-med.fr/)**, je m’occupe de la communication et je participe à la régie son et lumière des événements étudiants.
 
-**[E-Gab](https://www.instagram.com/e_gab_ecm/) · Responsable fablab**<br>
-J'accompagne les membres dans la conception et la réalisation de leurs prototypes.
-
-**[EC'lairage](https://eclairage.asso.centrale-med.fr/) · Responsable communication**<br>
-Je gère la communication de l'association de régie son et lumière et je participe à la mise en place technique des événements étudiants.
-
-## ~/liens
-
-[gaspardm.fr](https://gaspardm.fr/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/gaspard-menou-100421331/) &nbsp;·&nbsp; [gaspard.menou@centrale-med.fr](mailto:gaspard.menou@centrale-med.fr)
-
----
-
-<sub>marseille · mmxxvi</sub>
+De janvier 2025 à janvier 2026, j’ai été vice-président du **[FabLab Marseille](https://fablab.asso.centrale-med.fr/)** et responsable FabLab d’**[E-Gab](https://www.instagram.com/e_gab_ecm/)**. J’y ai aidé des étudiants à fabriquer leurs prototypes grâce à l’impression 3D, à la découpe laser et à l’électronique.
